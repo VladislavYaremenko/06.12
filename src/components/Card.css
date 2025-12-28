@@ -1,0 +1,27 @@
+#Card
+{
+  height: 45vh;
+  width: 20vh;
+  padding: 16px;
+  margin: 5px;
+  border: 1px solid grey
+}
+
+img
+{
+   width: 20vh;
+   height: 27vh;
+}
+
+p
+{
+  font-size: 1.6vh;
+  font-family: sans-serif;
+  margin-right: 30%
+}
+
+#price
+{
+  font-size: 2.5vh;
+  margin-right: 70%;
+}
